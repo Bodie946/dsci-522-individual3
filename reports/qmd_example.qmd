@@ -12,6 +12,7 @@ format:
 bibliography: references.bib
 execute:
   echo: false
+  message: false
 ---
 
 ```{r}
